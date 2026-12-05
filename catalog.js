@@ -84,6 +84,30 @@ const TOPIC_CATALOG = {
     revision: '2026-12',
     version: '2'
   },
+   C15: {
+    file: 'temes/C15.md',
+    status: 'disponible',
+    revision: '2026-12',
+    version: '2'
+  },
+   C16: {
+    file: 'temes/C16.md',
+    status: 'disponible',
+    revision: '2026-12',
+    version: '2'
+  },
+   C17: {
+    file: 'temes/C17.md',
+    status: 'disponible',
+    revision: '2026-12',
+    version: '2'
+  },
+   C18: {
+    file: 'temes/C18.md',
+    status: 'disponible',
+    revision: '2026-12',
+    version: '2'
+  },
   E16: {
     file: 'temes/E16.md',
     status: 'disponible',
